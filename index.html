@@ -111,9 +111,9 @@ main{display:grid;gap:12px}
 <div class="wrap">
 <main id="panels"></main></div>
 <details id="meth"><summary>Методика и примечания</summary><div class="note"><h4>Методика</h4><p>Мультипликаторы строятся point-in-time: отчётность применяется с фактической даты публикации.</p><p>
-ROE (LTM) = прибыль за 4 квартала / средний капитал за 4 квартала.<br>
+ROE (LTM, единая методика с 3К26) = чистая прибыль акционеров за последние 4 квартала / среднее арифметическое капитала акционеров на начало и конец этих 12 месяцев × 100. Исторический ROE по прежней методике выделен отдельно. P/E LTM = капитализация / прибыль акционеров LTM; P/B LTM = капитализация / капитал акционеров на конец отчётного периода. Новые значения применяются с даты публикации МСФО.<br>
 ROE (квартал, с 3К26) = 4 × чистая прибыль акционеров материнской компании за квартал / среднее арифметическое капитала акционеров на начало и конец квартала × 100. Капитал включает бессрочные долевые инструменты, исключает НДУ. Без корректировок на разовые эффекты. Архивные ROE и нормативы выделены отдельно и не сопоставляются с новыми рядами. ROE Сбера и новые показатели ДОМ.РФ не опубликованы до сверки источников.</p><p>
-ДОМ.РФ: мультипликаторы с 20.11.2025 (IPO).</p><p>Total return = цена + реинвестированные дивиденды (до налога). Индекс TR ребазируется к 100 на начало выбранного периода — сравнивайте банки на любом окне.</p><p>ВТБ: история цены до обратного сплита 5000:1 (15.07.2024) приведена к текущему номиналу. Т: сплит 1:10 (17.04.2026).</p><p>Н1.0 и Н1.2 — нормативы общего и основного капитала отдельных банков (соло) на 30.09/01.10.2026, без смешения с Н20 или Basel CAR. Для Т-Технологий — АО ТБанк. Исторические значения до сверки оставлены в архивных панелях. NPL, NIM, CIR, CoR и ROA — по доступному раскрытию, методики могут различаться. Квартальные данные обновлены отдельно; LTM, прогнозы, мультипликаторы и дивидендная история сохраняют прежнюю базу и не пересчитаны в рамках этой сверки.</p><div id="bnotes"></div></div></details>
+ДОМ.РФ: мультипликаторы с 20.11.2025 (IPO).</p><p>Total return = цена + реинвестированные дивиденды (до налога). Индекс TR ребазируется к 100 на начало выбранного периода — сравнивайте банки на любом окне.</p><p>ВТБ: история цены до обратного сплита 5000:1 (15.07.2024) приведена к текущему номиналу. Т: сплит 1:10 (17.04.2026).</p><p>Н1.0 и Н1.2 — нормативы общего и основного капитала отдельных банков (соло) на 30.09/01.10.2026, без смешения с Н20 или Basel CAR. Для Т-Технологий — АО ТБанк. Исторические значения до сверки оставлены в архивных панелях. NPL, NIM, CIR, CoR и ROA — по доступному раскрытию, методики могут различаться. База LTM шести банков обновлена на 30.09.2026, P/E, P/B, earnings yield и ROE LTM пересчитаны. P/TBV после новой даты не показывается до сверки нематериальных активов. NTM, прогнозы и дивидендная история не менялись. ДОМ.РФ сохраняет прежнюю базу до сверки полной МСФО.</p><div id="bnotes"></div></div></details>
 <script>
 (async()=>{
   try{
@@ -167,6 +167,50 @@ ROE (квартал, с 3К26) = 4 × чистая прибыль акционе
   }
   if(D.meta.DOMRF)D.notes.DOMRF=(D.notes.DOMRF||"")+"<br>Данные ДОМ.РФ за 3К26 по единой методике не проверены; в новых рядах отсутствуют.";
 })(D,verifiedQuarter);
+    const verifiedLTM = {"SBER":{"ni":[1707.4,1531.3,1308.4],"eqStart":7872.4,"nii":[3556,3158.8,2567.8],"nfi":[833.7,632.1,614.7],"source":"МСФО Сбера за 2025 и 9М26, отчёт о финансовом положении, прибыли и убытках и изменениях капитала."},"VTBR":{"ni":[483.7,393.1,366.8],"eqStart":2787.8,"nii":[433.6,625.4,267.9],"nfi":[307.1,278.2,226.2],"source":"Датабук ВТБ 9М26: 2.P&L строки 12, 15, 51; 3.Баланс, строка 55."},"T":{"ni":[177.004,145.2,115.9],"eqStart":633.8,"nii":[502.3,468.3,359.1],"nfi":[170.2,142.8,121],"source":"Датабук Т-Технологий 9М26: PL, строки 36, 49, 50; BS, строка 44. NFI — чистая выручка от услуг."},"SVCB":{"ni":[48.91,69.557,32.988],"eqStart":389.021,"nii":[176.519,194.091,120.806],"nfi":[48.894,38.961,33.829],"source":"Датабук Совкомбанка 9М26: ОПУ, строки 12, 18, 48; Баланс, строка 57."},"BSPB":{"ni":[37.847,24.106,33.415],"eqStart":221.619,"nii":[77.758,55.725,59.072],"nfi":[11.787,9.308,8.475],"source":"Датабук БСПБ 9М26: Income and Expenses structure, строка 47; Key Financials, строки 25–26; Assets and Liabili-s structure, строка 56."},"MBNK":{"ni":[null,null,null],"niQuarters":[4.971,2.506,4.731,4.903],"eqStart":122.238,"niiQuarters":[14.622,14.293,14.398,14.854],"nfiQuarters":[3.393,3.195,3.468,3.174],"source":"Датабук МТС Банка 9М26: PL по кварталам, строки 18, 47, 79; BS, строки 69 и 71."}};
+    (function applyVerifiedLTM(D,rows,inputs){
+ const end="2026-09-30", sum=a=>a.reduce((s,v)=>s+v,0), roll=a=>a[0]+a[1]-a[2];
+ const val=(a,b)=>a?sum(a):roll(b), finite=x=>typeof x==="number"&&Number.isFinite(x);
+ // Preserve former ROE LTM separately: old average convention is not identical to the new endpoint convention.
+ const old=D.metrics.find(m=>m.id==="roe_ltm");
+ if(old){old.label="ROE LTM (единая методика с 3К26)";D.metrics.push({...old,id:"roe_ltm_legacy",label:"ROE LTM (архивная методика)"})}
+ const pt=D.metrics.find(m=>m.id==="ptbv_ltm");if(pt)pt.label="P/TBV LTM (до новой сверки)";
+ for(const [t,b] of Object.entries(D.meta)){
+   const s=b.series, p=s.roe_ltm;if(!p)continue;
+   const pub=rows[t]?.pub||"2026-10-01";
+   const n=p.x.findIndex(x=>x>=pub),cut=n<0?p.x.length:n;
+   s.roe_ltm_legacy={x:p.x.slice(0,cut),y:p.y.slice(0,cut)};
+   delete s.roe_ltm;
+ }
+ function overlay(s,k,pub,xs,fn){
+   const old=s[k]||{x:[],y:[]};
+   const p=old.x.map((x,i)=>[x,old.y[i]]).filter(x=>x[0]<pub);
+   for(const x of xs)p.push([x,fn(x)]);
+   s[k]={x:p.map(v=>v[0]),y:p.map(v=>v[1])};
+ }
+ for(const [t,d] of Object.entries(inputs)){
+   if(!D.meta[t]||!D.last[t]||!rows[t])continue;
+   const r=rows[t],s=D.meta[t].series,L=D.last[t];
+   const ni=val(d.niQuarters,d.ni),nii=val(d.niiQuarters,d.nii),nfi=val(d.nfiQuarters,d.nfi),eq=r.eq;
+   const roe=100*ni/((d.eqStart+eq)/2);
+   if(![ni,nii,nfi,eq,roe].every(finite)||ni<=0||eq<=0)throw Error("Некорректная база LTM "+t);
+   const mc=new Map((s.mcap?.x||[]).map((x,i)=>[x,s.mcap.y[i]]));
+   const priceDates=[...mc.keys()].filter(x=>x>=r.pub).sort();
+   const stepDates=[...new Set([r.pub,...(s.close?.x||[]).filter(x=>x>=r.pub),...priceDates])].sort();
+   const fixed={net_income_parent_ltm:ni,nii_ltm:nii,nfi_ltm:nfi,equity_parent:eq,roe_ltm:roe};
+   for(const [k,v] of Object.entries(fixed))overlay(s,k,r.pub,stepDates,()=>v);
+   const calc=(k,x)=>{const m=mc.get(x);if(!finite(m)||m<=0)return null;return k==="pe_ltm"?m/ni:k==="pb_ltm"?m/eq:100*ni/m};
+   for(const k of ["pe_ltm","pb_ltm","ey"])overlay(s,k,r.pub,priceDates,x=>calc(k,x));
+   // Do not display a prior-quarter tangible book denominator as current.
+   if(s.ptbv_ltm)overlay(s,"ptbv_ltm",r.pub,stepDates,()=>null);
+   L.period=end; L.net_income_parent_ltm=ni;L.roe_ltm=roe;L.equity_parent=eq;L.nii_ltm=nii;L.nfi_ltm=nfi;
+   L.pe_ltm=finite(L.mcap)&&L.mcap>0?L.mcap/ni:null;
+   L.pb_ltm=finite(L.mcap)&&L.mcap>0?L.mcap/eq:null;
+   L.ey=finite(L.mcap)&&L.mcap>0?100*ni/L.mcap:null;L.ptbv_ltm=null;
+   D.notes[t]=(D.notes[t]||"")+"<br><b>LTM на 30.09.2026:</b> прибыль акционеров "+ni.toFixed(3)+" млрд ₽; капитал акционеров "+eq.toFixed(3)+" млрд ₽; ROE LTM "+roe.toFixed(2)+"%. "+d.source;
+ }
+ if(D.meta.DOMRF)D.notes.DOMRF=(D.notes.DOMRF||"")+"<br>База LTM ДОМ.РФ пока не обновлена: требуется полная консолидированная МСФО с прибылью и капиталом, относящимися к акционерам материнской компании.";
+})(D,verifiedQuarter,verifiedLTM);
     const M=D.metrics,T=(D.order&&D.order.length?D.order:Object.keys(D.meta)),sel=new Set(T);
 let panels=['tr_index','pb_ltm','roe_q','nim_q'],nP=4,range=null;
 const mById=id=>M.find(m=>m.id===id);
@@ -191,7 +235,7 @@ T.forEach(t=>{const L=D.last[t],m=D.meta[t];const d=document.createElement('div'
  <tr><td>P/E · P/B LTM</td><td>${fmt(L.pe_ltm,'x')} · ${fmt(L.pb_ltm,'x')}</td></tr>
  <tr><td>ROE 3К26 (единый)</td><td>${fmt(L.verified_roe_q,'%')}</td></tr>
   <tr><td>Н1.0 · Н1.2 (соло)</td><td>${fmt(L.verified_h10,'%')} · ${fmt(L.verified_h12,'%')}</td></tr>
-  <tr><td>ROE LTM (прежняя база)</td><td>${fmt(L.roe_ltm,'%')}</td></tr>
+  <tr><td>ROE LTM</td><td>${fmt(L.verified_quarter?L.roe_ltm:null,'%')}</td></tr>
  <tr><td>NIM · CIR</td><td>${fmt(L.nim_q,'%')} · ${fmt(L.cir_q,'%')}</td></tr>
  <tr><td>Цена 3М · 1Г</td><td><span class="${L.r3m>=0?'up':'dn'}">${L.r3m}%</span> · <span class="${L.r1y>=0?'up':'dn'}">${L.r1y}%</span></td></tr>
  <tr><td><b style="color:var(--fg)">Total return 3М · 1Г</b></td><td><b class="${L.r3m_tr>=0?'up':'dn'}">${L.r3m_tr>=0?'+':''}${L.r3m_tr}%</b> · <b class="${L.r1y_tr>=0?'up':'dn'}">${L.r1y_tr>=0?'+':''}${L.r1y_tr}%</b></td></tr>
