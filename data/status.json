@@ -1,35 +1,42 @@
 {
-  "updated_at": "2026-12-05T01:47:45.043420+03:00",
-  "date": "2026-12-04",
+  "updated_at": "2026-12-07T19:16:20.970341+03:00",
+  "date": "2026-12-07",
   "finalize": true,
   "tickers": {
     "SBER": {
-      "close": 283.75,
-      "source": "history"
+      "close": 277.55,
+      "systime": "2026-12-07 19:16:17",
+      "updatetime": "19:01:17"
     },
     "T": {
-      "close": 278.14,
-      "source": "history"
+      "close": 281.04,
+      "systime": "2026-12-07 19:16:18",
+      "updatetime": "19:01:17"
     },
     "VTBR": {
-      "close": 55.085,
-      "source": "history"
+      "close": 53.94,
+      "systime": "2026-12-07 19:16:18",
+      "updatetime": "19:01:17"
     },
     "DOMRF": {
-      "close": 2140.3,
-      "source": "history"
+      "close": 2118.2,
+      "systime": "2026-12-07 19:16:17",
+      "updatetime": "19:01:17"
     },
     "SVCB": {
-      "close": 10.635,
-      "source": "history"
+      "close": 10.565,
+      "systime": "2026-12-07 19:16:17",
+      "updatetime": "19:01:17"
     },
     "BSPB": {
-      "close": 232.42,
-      "source": "history"
+      "close": 229.57,
+      "systime": "2026-12-07 19:16:17",
+      "updatetime": "19:01:17"
     },
     "MBNK": {
-      "close": 892.0,
-      "source": "history"
+      "close": 876,
+      "systime": "2026-12-07 19:16:17",
+      "updatetime": "19:01:17"
     }
   },
   "backfilled": {
@@ -56,9 +63,9 @@
     ]
   },
   "imoex": {
-    "last": 2269.81,
-    "prev": 2306.39,
-    "updatetime": "23:50:03",
-    "systime": "2026-12-04 23:50:03"
+    "last": 2247.06,
+    "prev": 2271.86,
+    "updatetime": "19:16:20",
+    "systime": "2026-12-07 19:16:20"
   }
 }
