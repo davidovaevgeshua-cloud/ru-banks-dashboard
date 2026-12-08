@@ -1,71 +1,49 @@
 {
-  "updated_at": "2026-12-08T07:40:36.008636+03:00",
+  "updated_at": "2026-12-08T19:16:21.865494+03:00",
   "date": "2026-12-08",
-  "finalize": false,
+  "finalize": true,
   "tickers": {
     "SBER": {
-      "close": 277.89,
-      "systime": "2026-12-08 07:40:36",
-      "updatetime": "07:25:36"
+      "close": 278.41,
+      "systime": "2026-12-08 19:16:21",
+      "updatetime": "19:01:20"
     },
     "T": {
-      "close": 282,
-      "systime": "2026-12-08 07:40:36",
-      "updatetime": "07:25:36"
+      "close": 281.2,
+      "systime": "2026-12-08 19:16:21",
+      "updatetime": "19:01:20"
     },
     "VTBR": {
-      "close": 54.255,
-      "systime": "2026-12-08 07:40:36",
-      "updatetime": "07:25:36"
+      "close": 54.06,
+      "systime": "2026-12-08 19:16:21",
+      "updatetime": "19:01:20"
     },
     "DOMRF": {
-      "close": 2115.7,
-      "systime": "2026-12-08 07:40:36",
-      "updatetime": "07:25:36"
+      "close": 2109.6,
+      "systime": "2026-12-08 19:16:21",
+      "updatetime": "19:01:20"
     },
     "SVCB": {
-      "close": 10.555,
-      "systime": "2026-12-08 07:40:32",
-      "updatetime": "07:25:32"
+      "close": 10.67,
+      "systime": "2026-12-08 19:16:21",
+      "updatetime": "19:01:20"
     },
     "BSPB": {
-      "close": 228.36,
-      "systime": "2026-12-08 07:40:35",
-      "updatetime": "07:25:35"
+      "close": 227.5,
+      "systime": "2026-12-08 19:16:21",
+      "updatetime": "19:01:20"
     },
     "MBNK": {
-      "close": 880,
-      "systime": "2026-12-08 07:40:36",
-      "updatetime": "07:25:36"
+      "close": 864,
+      "systime": "2026-12-08 19:16:21",
+      "updatetime": "19:01:20"
     }
   },
-  "backfilled": {
-    "SBER": [
-      "2026-12-07"
-    ],
-    "T": [
-      "2026-12-07"
-    ],
-    "VTBR": [
-      "2026-12-07"
-    ],
-    "DOMRF": [
-      "2026-12-07"
-    ],
-    "SVCB": [
-      "2026-12-07"
-    ],
-    "BSPB": [
-      "2026-12-07"
-    ],
-    "MBNK": [
-      "2026-12-07"
-    ]
-  },
+  "backfilled": {},
   "imoex": {
-    "last": 2245.63,
+    "last": 2239.23,
     "prev": 2247.59,
-    "updatetime": "07:40:34",
-    "systime": "2026-12-08 07:40:34"
+    "updatetime": "19:16:19",
+    "systime": "2026-12-08 19:16:19"
   }
 }
