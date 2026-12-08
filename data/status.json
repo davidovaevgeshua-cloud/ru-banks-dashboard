@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T00:18:14.093327+03:00",
+  "updated_at": "2026-12-09T01:26:24.074210+03:00",
   "date": "2026-12-08",
   "finalize": true,
   "tickers": {
@@ -12,24 +12,29 @@
       "source": "history"
     },
     "VTBR": {
-      "close": 54.06,
-      "source": "history"
+      "close": 54.17,
+      "systime": "2026-12-08 23:50:39",
+      "updatetime": "23:50:25"
     },
     "DOMRF": {
-      "close": 2109.6,
-      "source": "history"
+      "close": 2114.9,
+      "systime": "2026-12-08 23:50:39",
+      "updatetime": "23:50:25"
     },
     "SVCB": {
-      "close": 10.67,
-      "source": "history"
+      "close": 10.615,
+      "systime": "2026-12-08 23:50:39",
+      "updatetime": "23:50:25"
     },
     "BSPB": {
-      "close": 227.5,
-      "source": "history"
+      "close": 228.59,
+      "systime": "2026-12-08 23:50:39",
+      "updatetime": "23:50:25"
     },
     "MBNK": {
-      "close": 864.0,
-      "source": "history"
+      "close": 870,
+      "systime": "2026-12-08 23:50:39",
+      "updatetime": "23:50:25"
     }
   },
   "backfilled": {
@@ -37,21 +42,6 @@
       "2026-12-08"
     ],
     "T": [
-      "2026-12-08"
-    ],
-    "VTBR": [
-      "2026-12-08"
-    ],
-    "DOMRF": [
-      "2026-12-08"
-    ],
-    "SVCB": [
-      "2026-12-08"
-    ],
-    "BSPB": [
-      "2026-12-08"
-    ],
-    "MBNK": [
       "2026-12-08"
     ]
   },
