@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T05:24:22.423049+03:00",
+  "updated_at": "2026-12-12T07:14:12.114802+03:00",
   "date": "2026-12-11",
-  "finalize": true,
+  "finalize": false,
   "tickers": {
     "SBER": {
       "close": 276.71,
@@ -12,19 +12,16 @@
       "source": "history"
     },
     "VTBR": {
-      "close": 54.39,
-      "systime": "2026-12-11 23:50:41",
-      "updatetime": "23:50:27"
+      "close": 53.83,
+      "source": "history"
     },
     "DOMRF": {
-      "close": 2152.9,
-      "systime": "2026-12-11 23:50:41",
-      "updatetime": "23:50:27"
+      "close": 2138.0,
+      "source": "history"
     },
     "SVCB": {
-      "close": 10.365,
-      "systime": "2026-12-11 23:50:41",
-      "updatetime": "23:50:27"
+      "close": 10.35,
+      "source": "history"
     },
     "BSPB": {
       "close": 231.52,
@@ -42,6 +39,15 @@
     "T": [
       "2026-12-11"
     ],
+    "VTBR": [
+      "2026-12-11"
+    ],
+    "DOMRF": [
+      "2026-12-11"
+    ],
+    "SVCB": [
+      "2026-12-11"
+    ],
     "BSPB": [
       "2026-12-11"
     ],
@@ -53,6 +59,6 @@
     "last": 2219.72,
     "prev": 2243.7,
     "updatetime": "23:50:03",
-    "systime": "2026-12-11 23:50:03"
+    "systime": "2026-12-12 06:59:22"
   }
 }
