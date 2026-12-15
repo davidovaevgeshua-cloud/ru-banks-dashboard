@@ -1,68 +1,64 @@
 {
-  "updated_at": "2026-12-14T19:26:35.573907+03:00",
-  "date": "2026-12-14",
+  "updated_at": "2026-12-15T06:11:59.768229+03:00",
+  "date": "2026-12-15",
   "finalize": true,
   "tickers": {
     "SBER": {
-      "close": 277.22,
-      "systime": "2026-12-14 19:26:36",
-      "updatetime": "19:11:35"
+      "close": 277.37,
+      "source": "history"
     },
     "T": {
-      "close": 283.62,
-      "systime": "2026-12-14 19:26:28",
-      "updatetime": "19:11:27"
+      "close": 283.36,
+      "source": "history"
     },
     "VTBR": {
-      "close": 54.72,
-      "systime": "2026-12-14 19:26:36",
-      "updatetime": "19:11:35"
+      "close": 54.695,
+      "source": "history"
     },
     "DOMRF": {
-      "close": 2141.7,
-      "systime": "2026-12-14 19:26:34",
-      "updatetime": "19:11:33"
+      "close": 2140.2,
+      "source": "history"
     },
     "SVCB": {
-      "close": 10.46,
-      "systime": "2026-12-14 19:26:20",
-      "updatetime": "19:11:20"
+      "close": 10.45,
+      "source": "history"
     },
     "BSPB": {
-      "close": 238.99,
-      "systime": "2026-12-14 19:26:35",
-      "updatetime": "19:11:34"
+      "close": 238.51,
+      "source": "history"
     },
     "MBNK": {
-      "close": 883,
-      "systime": "2026-12-14 19:26:35",
-      "updatetime": "19:11:34"
+      "close": 884.0,
+      "source": "history"
     }
   },
   "backfilled": {
     "SBER": [
-      "2026-12-11"
+      "2026-12-14"
     ],
     "T": [
-      "2026-12-11"
+      "2026-12-14"
     ],
     "VTBR": [
-      "2026-12-11"
+      "2026-12-14"
     ],
     "DOMRF": [
-      "2026-12-11"
+      "2026-12-14"
     ],
     "SVCB": [
-      "2026-12-11"
+      "2026-12-14"
     ],
     "BSPB": [
-      "2026-12-11"
+      "2026-12-14"
+    ],
+    "MBNK": [
+      "2026-12-14"
     ]
   },
   "imoex": {
-    "last": 2241.79,
+    "last": 2225.45,
     "prev": 2203.27,
-    "updatetime": "19:26:36",
-    "systime": "2026-12-14 19:26:36"
+    "updatetime": "23:50:03",
+    "systime": "2026-12-14 23:50:03"
   }
 }
