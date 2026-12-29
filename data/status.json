@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T02:29:03.189423+03:00",
+  "updated_at": "2026-12-29T03:19:23.036409+03:00",
   "date": "2026-12-28",
   "finalize": true,
   "tickers": {
@@ -24,14 +24,12 @@
       "source": "history"
     },
     "BSPB": {
-      "close": 232,
-      "systime": "2026-12-28 23:50:42",
-      "updatetime": "23:50:13"
+      "close": 233.12,
+      "source": "history"
     },
     "MBNK": {
-      "close": 829.5,
-      "systime": "2026-12-28 23:50:42",
-      "updatetime": "23:50:13"
+      "close": 830.0,
+      "source": "history"
     }
   },
   "backfilled": {
@@ -48,6 +46,12 @@
       "2026-12-28"
     ],
     "SVCB": [
+      "2026-12-28"
+    ],
+    "BSPB": [
+      "2026-12-28"
+    ],
+    "MBNK": [
       "2026-12-28"
     ]
   },
