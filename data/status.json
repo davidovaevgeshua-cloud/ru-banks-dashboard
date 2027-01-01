@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T18:34:58.755357+03:00",
+  "updated_at": "2027-01-01T19:26:20.760878+03:00",
   "date": "2027-01-01",
-  "finalize": false,
+  "finalize": true,
   "tickers": {
     "SBER": {
       "close": 275.33,
